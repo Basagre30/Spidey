@@ -1,0 +1,29 @@
+/* id selector */
+#form{
+    text-align: center;
+    color: rgb(147, 147, 217);
+}
+
+
+
+/* element selector */
+label{
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(157, 157, 220);
+    font-weight: bold;
+    font-style: italic;
+}
+
+input, select, legend, fieldset {
+    color: white;
+    padding: 5px;
+}
+
+option{
+    color: white;
+}
+
+/* universal selector */
+* {
+    background-image: url("https://www.nielsen.com/wp-content/uploads/sites/2/2026/08/9769-spider-man-article-graphics-d02_Meta.jpg");
+}
